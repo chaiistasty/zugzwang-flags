@@ -1,0 +1,22 @@
+name: Bug report
+description: Show a minimal case that behaves unexpectedly.
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Version, operating system and runtime
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Smallest example or steps to reproduce
+      description: Use synthetic inputs. Remove credentials, private paths and personal information.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What did you expect and what happened instead?
+    validations:
+      required: true
